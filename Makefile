@@ -232,7 +232,7 @@ build-gh-pages:
 
 	git \
 	  clone \
-	    "https://github.com/$(_GITHUB_NS)/$(_PROJECT)-website" \
+	    "https://github.com/$(_GITHUB_NS)/$(_GITHUB_PROJECT_NAME)" \
 	    --branch \
 	      "gh-pages" \
 	    "$(BUILD_DIR)" || \
@@ -249,7 +249,7 @@ build-gh-pages:
 	  remote \
 	    add \
 	      "origin-$(_GITHUB_NS)" \
-	      "github:$(_GITHUB_NS)/$(_GITHUB_PROJECT_NAME)" || \
+	      "https://github/$(_GITHUB_NS)/$(_GITHUB_PROJECT_NAME)" || \
 	true; \
 	git \
 	  -C \
