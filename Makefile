@@ -192,8 +192,6 @@ build-html-md-pandoc:
 	    -H \
 	      "favicon.html" \
 	    -H \
-	      "google-site-verification.html" \
-	    -H \
 	      "carousel.css" \
 	    -V \
 	      title:"" \
