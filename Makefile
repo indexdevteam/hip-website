@@ -245,7 +245,7 @@ build-gh-pages:
 	  remote \
 	    add \
 	      "origin-$(_GITHUB_NS)" \
-	      "https://github/$(_GITHUB_NS)/$(_GITHUB_PROJECT_NAME)" || \
+	      "https://github.com/$(_GITHUB_NS)/$(_GITHUB_PROJECT_NAME)" || \
 	true; \
 	git \
 	  -C \
