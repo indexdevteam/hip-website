@@ -191,8 +191,6 @@ build-html-md-pandoc:
 	      "dark-mode.html" \
 	    -H \
 	      "favicon.html" \
-	    -H \
-	      "carousel.css" \
 	    -V \
 	      title:"" \
 	    -o \
